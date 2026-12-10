@@ -1100,6 +1100,15 @@
 <dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
   <generalComment/>
 </factor>
+  <factor>
+<referenceToFlowDataSet refObjectId="b5e3438d-f01c-4e18-89fb-a0215d5ba067" type="flow data set" uri="../flows/b5e3438d-f01c-4e18-89fb-a0215d5ba067.xml" version="01.00.004"> 
+  <common:shortDescription xml:lang="en">Methyl bromide(Mass,kg,Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+</referenceToFlowDataSet>
+<exchangeDirection>Output</exchangeDirection>
+<meanValue>0.57</meanValue>
+<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+  <generalComment/>
+</factor>
   
 </characterisationFactors>
 </LCIAMethodDataSet>
