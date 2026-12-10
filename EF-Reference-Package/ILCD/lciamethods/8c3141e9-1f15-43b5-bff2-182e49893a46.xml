@@ -3,7 +3,7 @@
  <LCIAMethodInformation>
   <dataSetInformation>
 <common:UUID>8c3141e9-1f15-43b5-bff2-182e49893a46</common:UUID>
-<common:name xml:lang="en">Human toxicity, non-cancer_organics</common:name>
+<common:name xml:lang="en">Human toxicity, non-cancer-organics</common:name>
 <common:name xml:lang="zh">人类毒性, 非致癌-有机物</common:name>
 <methodology>Environmental Footprint</methodology>
 <impactCategory>Non-cancer human health effects</impactCategory>

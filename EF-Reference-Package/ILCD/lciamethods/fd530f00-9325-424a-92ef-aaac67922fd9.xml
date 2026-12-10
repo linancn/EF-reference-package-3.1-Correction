@@ -4,7 +4,7 @@
   <dataSetInformation>
 <common:UUID>fd530f00-9325-424a-92ef-aaac67922fd9</common:UUID>
 <common:name xml:lang="en">Ecotoxicity, freshwater-organics</common:name>
-<common:name xml:lang="en">生态毒性, 淡水-有机物</common:name>
+<common:name xml:lang="zh">生态毒性, 淡水-有机物</common:name>
 <methodology>Environmental Footprint</methodology>
 <impactCategory>Aquatic eco-toxicity</impactCategory>
 <impactIndicator>Comparative Toxic Unit for ecosystems (CTUe) </impactIndicator>
