@@ -39,7 +39,7 @@ For every multi-UUID group, the recommended `canonical_uuid` is selected determi
 | `case_only_diff` | 6 | 6 | 0 |
 | `characterized_vs_zero_cf` | 3 | 3 | 0 |
 
-Total safe O(1) UUID alias mappings in `flat_alias_map`: **196** (covering both `(baseName, compartment)` duplicates and CF-compatible same-`(CAS, compartment)` monomer aliases).
+Total safe O(1) UUID alias mappings in `flat_alias_map`: **236** (covering both `(baseName, compartment)` duplicates and CF-compatible same-`(CAS, compartment)` monomer aliases).
 
 ---
 
@@ -86,9 +86,8 @@ After adding verified `<CASNumber>` tags to all 11 remaining non-CC monomer fami
 | --- | ---: | --- |
 | `different_reference_flow_property` | 2 | `keep_distinct` |
 | `intentional_origin_or_form_distinction` | 68 | `keep_distinct` |
-| `synonym_baseName_duplicate_same_cas` | 146 | `alias_to_canonical` |
-| `track_a_hfe_isomer_cas_collision` | 45 | `pending_track_a_cf_reconciliation` |
-| `track_a_split_ec_or_cf_divergence` | 97 | `pending_track_a_cf_reconciliation` |
+| `synonym_baseName_duplicate_same_cas` | 186 | `alias_to_canonical` |
+| `track_a_split_ec_or_cf_divergence` | 84 | `pending_track_a_cf_reconciliation` |
 
 ---
 
