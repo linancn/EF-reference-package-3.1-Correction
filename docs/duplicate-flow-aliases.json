@@ -17377,7 +17377,7 @@
       "cas": "756-13-8",
       "compartment": "Emissions / Emissions to air / Emissions to air, unspecified",
       "baseNames": [
-        "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone",
+        "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone",
         "perfluoro-2-methyl-3-pentanone"
       ],
       "classification": "synonym_baseName_duplicate_same_cas",
@@ -17407,7 +17407,7 @@
         {
           "uuid": "ce70935a-a344-4bb4-97f9-eb3aab3d326d",
           "version": "00.00.002",
-          "baseName": "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone",
+          "baseName": "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone",
           "ref_flow_property": "Mass",
           "has_cf": true,
           "cf_method_count": 6,
@@ -17427,7 +17427,7 @@
       "cas": "756-13-8",
       "compartment": "Emissions / Emissions to air / Emissions to air, unspecified (long-term)",
       "baseNames": [
-        "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone",
+        "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone",
         "perfluoro-2-methyl-3-pentanone"
       ],
       "classification": "synonym_baseName_duplicate_same_cas",
@@ -17441,7 +17441,7 @@
         {
           "uuid": "64775608-d065-4731-b84c-55464e03cced",
           "version": "00.00.002",
-          "baseName": "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone",
+          "baseName": "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone",
           "ref_flow_property": "Mass",
           "has_cf": true,
           "cf_method_count": 6,
@@ -17477,7 +17477,7 @@
       "cas": "756-13-8",
       "compartment": "Emissions / Emissions to air / Emissions to non-urban air or from high stacks",
       "baseNames": [
-        "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone",
+        "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone",
         "perfluoro-2-methyl-3-pentanone"
       ],
       "classification": "synonym_baseName_duplicate_same_cas",
@@ -17491,7 +17491,7 @@
         {
           "uuid": "7c8b93aa-b440-4132-b452-784e2a5dbd73",
           "version": "00.00.002",
-          "baseName": "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone",
+          "baseName": "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone",
           "ref_flow_property": "Mass",
           "has_cf": true,
           "cf_method_count": 6,
@@ -17527,7 +17527,7 @@
       "cas": "756-13-8",
       "compartment": "Emissions / Emissions to air / Emissions to urban air close to ground",
       "baseNames": [
-        "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone",
+        "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone",
         "perfluoro-2-methyl-3-pentanone"
       ],
       "classification": "synonym_baseName_duplicate_same_cas",
@@ -17541,7 +17541,7 @@
         {
           "uuid": "38d0a3e3-5f56-40e8-b191-46b97510a0ba",
           "version": "00.00.002",
-          "baseName": "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone",
+          "baseName": "1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone",
           "ref_flow_property": "Mass",
           "has_cf": true,
           "cf_method_count": 6,

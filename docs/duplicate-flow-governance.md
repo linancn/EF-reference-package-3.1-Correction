@@ -77,7 +77,7 @@ After adding verified `<CASNumber>` tags to all 11 remaining non-CC monomer fami
 | `dichloromethane`, `methylene chloride` | `75-09-2` | 13 | `synonym_baseName_duplicate_same_cas` |
 | `1,1-difluoroethene`, `hfc-1132a` | `75-38-7` | 5 | `synonym_baseName_duplicate_same_cas` |
 | `hfc-1234yf`, `polyhaloalkene` | `754-12-1` | 5 | `synonym_baseName_duplicate_same_cas` |
-| `1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone`, `perfluoro-2-methyl-3-pentanone` | `756-13-8` | 4 | `synonym_baseName_duplicate_same_cas` |
+| `1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone`, `perfluoro-2-methyl-3-pentanone` | `756-13-8` | 4 | `synonym_baseName_duplicate_same_cas` |
 | `hfc-116`, `pfc-116` | `76-16-4` | 4 | `synonym_baseName_duplicate_same_cas` |
 
 ### 4. Same-`(CAS, compartment)` Groups Breakdown
